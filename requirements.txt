@@ -1,0 +1,7 @@
+# Kafka client library
+confluent-kafka==2.11.1
+
+# Utility and helper libraries
+python-dotenv==1.0.1
+loguru==0.7.2
+
